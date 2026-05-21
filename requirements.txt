@@ -1,0 +1,27 @@
+# Web框架
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# AI核心 (DeepSeek 兼容 OpenAI 接口)
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+chromadb>=0.5.0
+
+# 向量模型 (本地免费，无需API)
+sentence-transformers>=3.0.0
+
+# 数据库 (SQLite本地开发 / MySQL生产)
+sqlalchemy>=2.0.0
+
+# 文件解析
+pypdf>=4.0.0
+
+# 用户认证
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.0
+bcrypt<5  # passlib 不兼容 bcrypt 5.x
+
+# 环境变量管理
+python-dotenv>=1.0.0

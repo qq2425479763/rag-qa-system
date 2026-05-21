@@ -1,0 +1,14 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - MYSQL_URL=${MYSQL_URL}
+      - REDIS_URL=${REDIS_URL}
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
